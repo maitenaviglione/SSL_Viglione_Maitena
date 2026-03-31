@@ -1,0 +1,1 @@
+En este directorio se desarrollará un programa básico en lenguaje C como parte del TP0.
